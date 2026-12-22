@@ -1,0 +1,7 @@
+claim,value,basis,source_or_reason,how_read
+Average sneeze,80 to 100 dB,Data,Secondary measurement summaries,Search result text
+Male sneeze,about 90 dB at 2 feet,Data,Noise Measurement Systems summary,Search result text
+Karman line,100 km,Data,FAI convention,Search result text
+Sound in vacuum,no ordinary propagation,Calculated,Mechanical wave physics,Search result summary
+Geometric loss to 100 km,100 dB,Calculated,Inverse square law,Model
+Absorption and refraction,large and altitude dependent,Assumed,Atmospheric acoustics judgement,Model limitation
